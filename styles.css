@@ -58,6 +58,18 @@ h2 { margin-bottom: 0; font-size: clamp(33px, 4vw, 47px); line-height: 1.06; fon
 .tags span { padding: 5px 7px; border: 1px solid #d7d8ce; border-radius: 3px; color: #5a6258; font: 9px var(--mono); }
 .text-link { margin-top: auto; color: var(--green); font-size: 12px; font-weight: 700; }
 .text-link span { margin-left: 5px; }
+.mini-app { margin: 2px 0 21px; padding: 13px; border: 1px solid #d8dace; border-radius: 4px; background: #ffffffa8; }
+.mini-app label { display: block; margin-bottom: 10px; color: #545d52; font-size: 10px; font-weight: 600; }
+.mini-app input, .mini-app select { width: 100%; min-height: 36px; margin-top: 5px; padding: 8px 9px; border: 1px solid #d6d9ce; border-radius: 3px; color: var(--ink); background: #fff; font: 12px var(--sans); }
+.mini-app input:focus, .mini-app select:focus, .mini-button:focus-visible, .choice-button:focus-visible, .reset-button:focus-visible { outline: 2px solid #5c8061; outline-offset: 2px; }
+.mini-button, .choice-button { min-height: 35px; padding: 8px 11px; border: 0; border-radius: 3px; color: #fff; background: var(--green); font: 600 11px var(--sans); cursor: pointer; }
+.mini-button:hover, .choice-button:hover { background: #304c36; }
+.app-result { margin: 10px 0 0; color: #3c5841; font-size: 11px; font-weight: 600; overflow-wrap: anywhere; }
+.password-result { font-family: var(--mono); }
+.mini-label { margin: 0 0 9px; color: #545d52; font-size: 10px; font-weight: 600; }
+.choice-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.choice-button { flex: 1; min-width: 62px; padding-left: 7px; padding-right: 7px; }
+.reset-button { margin-top: 10px; padding: 5px 0; border: 0; color: #667161; background: transparent; font: 10px var(--sans); text-decoration: underline; cursor: pointer; }
 .about { min-height: 335px; padding-top: 75px; padding-bottom: 75px; display: grid; grid-template-columns: .8fr 1.35fr .65fr; align-items: center; gap: 32px; background: #e8eadf; }
 .about-label { align-self: start; color: var(--green); font: 10px/1.7 var(--mono); letter-spacing: .1em; }
 .about-star { font-size: 27px; }.about-label p { margin-top: 15px; }
